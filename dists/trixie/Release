@@ -1,0 +1,19 @@
+Origin: Kinakomofmof
+Label: Kinakomofmof APT Repository
+Codename: trixie
+Date: Sun, 06 Dec 2026 12:11:11 UTC
+Architectures: arm64
+Components: main
+Description: Custom APT repository for Kinakomofmof
+MD5Sum:
+ 56e4aac43d640763e6a3e77319c4aaf5 743 main/binary-arm64/Packages
+ 28377d5fc43471fcdf58583cf494635c 485 main/binary-arm64/Packages.gz
+ 40fdfabe739467dc4cdc6a6aac5f90a9 144 main/binary-arm64/Release
+SHA1:
+ e3bc9bb24857922a7cbd4de8d3ebfa296d3f0afb 743 main/binary-arm64/Packages
+ 869bf9285d7c11dd6d70398ab423155892bfba2e 485 main/binary-arm64/Packages.gz
+ 1905148d68352d1a0c3ee316198e5e987ef0ab73 144 main/binary-arm64/Release
+SHA256:
+ 4051d31720ebbbe51c3155a936d22a01c75aa57b2e50644c641795023873b9a1 743 main/binary-arm64/Packages
+ af0921e46299ded82d236f93752e7271db95e36d1b527ce12935227b43c33f4e 485 main/binary-arm64/Packages.gz
+ 56a260a574dd4e64aa9abfa7878f8143d6fdad1e5f9f036610a6d3ee941f4c79 144 main/binary-arm64/Release
