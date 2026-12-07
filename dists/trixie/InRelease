@@ -1,29 +1,33 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Origin: Kinakomofmof
-Label: Kinakomofmof APT Repository
-Codename: trixie
-Date: Mon, 07 Dec 2026 08:28:12 UTC
 Architectures: arm64
+Codename: trixie
 Components: main
+Date: Mon, 07 Dec 2026 09:31:25 +0000
 Description: Custom APT repository for Kinakomofmof
+Label: Kinakomofmof APT Repository
+Origin: Kinakomofmof
 MD5Sum:
- c7eae7527e6598b4ac4b574e9170a84e 743 main/binary-arm64/Packages
- 5d0c7c1f094c1332c632fe2b98739020 487 main/binary-arm64/Packages.gz
- 40fdfabe739467dc4cdc6a6aac5f90a9 144 main/binary-arm64/Release
+ 1068c50bd92dfd37576a968669e1165f             2226 main/binary-arm64/Packages
+ f1c05828d4af0b943eed62bf50368b5e              718 main/binary-arm64/Packages.gz
+ 40fdfabe739467dc4cdc6a6aac5f90a9              144 main/binary-arm64/Release
 SHA1:
- f317e5cf3ef93b3f787590b5f2f0572053391629 743 main/binary-arm64/Packages
- 8d1bd65f9c7edbe2bd2d3fbde490a80523759e6e 487 main/binary-arm64/Packages.gz
- 1905148d68352d1a0c3ee316198e5e987ef0ab73 144 main/binary-arm64/Release
+ ec681fc9dad59724092b48c1ea943701b98a1e0f             2226 main/binary-arm64/Packages
+ 966858913e75b1aae0a54b8d993377b41f5cb012              718 main/binary-arm64/Packages.gz
+ 1905148d68352d1a0c3ee316198e5e987ef0ab73              144 main/binary-arm64/Release
 SHA256:
- 7fddc259b59b395bbe2d1fe91d54bd4491b235023075f2c01422dc3c09ed7c1f 743 main/binary-arm64/Packages
- 6505581b3f142f2265155518a40a84a9edf4d978c1f9691245256f2e80c6ceb1 487 main/binary-arm64/Packages.gz
- 56a260a574dd4e64aa9abfa7878f8143d6fdad1e5f9f036610a6d3ee941f4c79 144 main/binary-arm64/Release
+ 8bf1031f04116bf2465c0bca3e5f1f3c6f0b354b535e71417a04955a664a9c42             2226 main/binary-arm64/Packages
+ 0d47de6644c1221bf2f84a09c93acbde882f30c446b3306a13e8c3e0c2b0c7e6              718 main/binary-arm64/Packages.gz
+ 56a260a574dd4e64aa9abfa7878f8143d6fdad1e5f9f036610a6d3ee941f4c79              144 main/binary-arm64/Release
+SHA512:
+ 2c474d565d7e55ba1c09f9177c863bd2ae222948bb0be2facb2872f7d54b3535967e2a1ca4ec7c7b8788f88dbd64cdc116fcdac6c7297d38bda0eb68b6fba233             2226 main/binary-arm64/Packages
+ 3998ab8ad68ad20153de8bfba0a9c8bfcec7b9061b9352950d1fcf643e5289574085753638ff63a958e8db80eccf280551091e91285e7c44ba68bfb915fef1a0              718 main/binary-arm64/Packages.gz
+ 19cfb803087fc6cbd16e2440b0b37549d9b1056df7df29707dea6825bad32d5eab0c376448fea2c3129f452dc137c230db40e860b6f5f5d64c86fab6a8b46fd4              144 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBCfsZ9Khqop2p/1V5cNIe06g/GAUCaxZuHAAKCRB5cNIe06g/
-GBlhAQDAAH3tUqLi9N+CudmHH8Oc5pPb3oghkk09XbES4WC0wQEAxZ0g1SfJv9o/
-ETn8gmCaduMXvKhZKkMSED7r1in9VQU=
-=zVY7
+iHUEARYKAB0WIQRBCfsZ9Khqop2p/1V5cNIe06g/GAUCaxZ87QAKCRB5cNIe06g/
+GM7wAQD2iXO0zGdUT88XntLs8ksol5vtlZz0Kf6UFcdy1jT5GwEAjKbh0lJTFcZY
+3Yw/tr/kwN0EY9Jz0zyH5qEuCxAaPQ4=
+=+pCh
 -----END PGP SIGNATURE-----
