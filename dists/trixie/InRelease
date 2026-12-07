@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: Kinakomofmof
 Label: Kinakomofmof APT Repository
 Codename: trixie
-Date: Mon, 07 Dec 2026 08:20:45 UTC
+Date: Mon, 07 Dec 2026 08:28:12 UTC
 Architectures: arm64
 Components: main
 Description: Custom APT repository for Kinakomofmof
 MD5Sum:
- 9051b4610b7e92b919cc4837f3a36695 743 main/binary-arm64/Packages
- b832441e43b325e8fcb1ce07f0496dad 490 main/binary-arm64/Packages.gz
+ c7eae7527e6598b4ac4b574e9170a84e 743 main/binary-arm64/Packages
+ 5d0c7c1f094c1332c632fe2b98739020 487 main/binary-arm64/Packages.gz
  40fdfabe739467dc4cdc6a6aac5f90a9 144 main/binary-arm64/Release
 SHA1:
- 0e78eacd9fb73fa25c2a2f6ea3c5e052853ffd91 743 main/binary-arm64/Packages
- 221dbdcb37d67d6b28f55ae732f6c90e347e5597 490 main/binary-arm64/Packages.gz
+ f317e5cf3ef93b3f787590b5f2f0572053391629 743 main/binary-arm64/Packages
+ 8d1bd65f9c7edbe2bd2d3fbde490a80523759e6e 487 main/binary-arm64/Packages.gz
  1905148d68352d1a0c3ee316198e5e987ef0ab73 144 main/binary-arm64/Release
 SHA256:
- ff4519d5f5881bc7333d6d78762957efbf1093e9134026b37a57844dd4e1c3b4 743 main/binary-arm64/Packages
- 24a94e5275d34b60695a84f7f225c803b15b486ca9827a808d30726e55f60e50 490 main/binary-arm64/Packages.gz
+ 7fddc259b59b395bbe2d1fe91d54bd4491b235023075f2c01422dc3c09ed7c1f 743 main/binary-arm64/Packages
+ 6505581b3f142f2265155518a40a84a9edf4d978c1f9691245256f2e80c6ceb1 487 main/binary-arm64/Packages.gz
  56a260a574dd4e64aa9abfa7878f8143d6fdad1e5f9f036610a6d3ee941f4c79 144 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBCfsZ9Khqop2p/1V5cNIe06g/GAUCaxZsaAAKCRB5cNIe06g/
-GG3DAQCrgx3vxKCWlmcI1/RCqqY5IFFsBCMSz01zHUVCUJ4uUwEAoy2QlogOyWxB
-WLQyLHKQUu/BN2JcBH1qNhCDttJDYw4=
-=7JOv
+iHUEARYKAB0WIQRBCfsZ9Khqop2p/1V5cNIe06g/GAUCaxZuHAAKCRB5cNIe06g/
+GBlhAQDAAH3tUqLi9N+CudmHH8Oc5pPb3oghkk09XbES4WC0wQEAxZ0g1SfJv9o/
+ETn8gmCaduMXvKhZKkMSED7r1in9VQU=
+=zVY7
 -----END PGP SIGNATURE-----
