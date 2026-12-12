@@ -46,3 +46,19 @@ Section: misc
 Priority: optional
 Description: ARCANAOSERO
 
+Package: arcanaosero
+Version: 3.0.2
+Architecture: arm64
+Maintainer: KMF <Unknown>
+Installed-Size: 103952
+Depends: libasound2t64, libatomic1, libbrotli1, libbz2-1.0, libc6, libfreetype6, libgcc-s1, libgif7, libglib2.0-0t64, libgraphite2-3, libharfbuzz0b, libjpeg62-turbo, liblcms2-2, libpcre2-8-0, libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
+Provides: arcanaosero
+Filename: pool/main/a/arcanaosero/arcanaosero_3.0.2_arm64.deb
+Size: 25436680
+MD5sum: a6b9921a669e1ef68f57696bc5d7b81f
+SHA1: 31244780aeaafcd6db9dcd63e0ea67c6666d80c0
+SHA256: 326e936112a95bfd8bcca376d75e3ffe4b2801f6a1766f691768f071bfc652be
+Section: misc
+Priority: optional
+Description: ARCANAOSERO
+

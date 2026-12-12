@@ -1,23 +1,23 @@
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Mon, 07 Dec 2026 09:31:25 +0000
+Date: Sat, 12 Dec 2026 01:11:10 +0000
 Description: Custom APT repository for Kinakomofmof
 Label: Kinakomofmof APT Repository
 Origin: Kinakomofmof
 MD5Sum:
- 1068c50bd92dfd37576a968669e1165f             2226 main/binary-arm64/Packages
- f1c05828d4af0b943eed62bf50368b5e              718 main/binary-arm64/Packages.gz
+ a6c45e51849af1fdd3ef53edb01ec6f0             2968 main/binary-arm64/Packages
+ 3351ca529011e4ef55e156e1c37a6355              833 main/binary-arm64/Packages.gz
  40fdfabe739467dc4cdc6a6aac5f90a9              144 main/binary-arm64/Release
 SHA1:
- ec681fc9dad59724092b48c1ea943701b98a1e0f             2226 main/binary-arm64/Packages
- 966858913e75b1aae0a54b8d993377b41f5cb012              718 main/binary-arm64/Packages.gz
+ fb0f043958f39a334ac28c8a28b6c3b25247b955             2968 main/binary-arm64/Packages
+ 3f1c2ab9434557a562fcec0899c474f7705c4e82              833 main/binary-arm64/Packages.gz
  1905148d68352d1a0c3ee316198e5e987ef0ab73              144 main/binary-arm64/Release
 SHA256:
- 8bf1031f04116bf2465c0bca3e5f1f3c6f0b354b535e71417a04955a664a9c42             2226 main/binary-arm64/Packages
- 0d47de6644c1221bf2f84a09c93acbde882f30c446b3306a13e8c3e0c2b0c7e6              718 main/binary-arm64/Packages.gz
+ 2bf64663e3a032062ff641a9a421c3bd875a09919cf175672c58acb197fe02b0             2968 main/binary-arm64/Packages
+ e2c209c021eaad3e0a20641947cc98d6c0fd762dbf5203d5e25d404f6b45b171              833 main/binary-arm64/Packages.gz
  56a260a574dd4e64aa9abfa7878f8143d6fdad1e5f9f036610a6d3ee941f4c79              144 main/binary-arm64/Release
 SHA512:
- 2c474d565d7e55ba1c09f9177c863bd2ae222948bb0be2facb2872f7d54b3535967e2a1ca4ec7c7b8788f88dbd64cdc116fcdac6c7297d38bda0eb68b6fba233             2226 main/binary-arm64/Packages
- 3998ab8ad68ad20153de8bfba0a9c8bfcec7b9061b9352950d1fcf643e5289574085753638ff63a958e8db80eccf280551091e91285e7c44ba68bfb915fef1a0              718 main/binary-arm64/Packages.gz
+ 12ef3d762dadc71a42012bef9614532908f9e21d35ffedd20fb34d88c52e70c4f500ff2a7f4f87b3f12e1fc64c75611e03948506385389ddeaf9c15021c13ced             2968 main/binary-arm64/Packages
+ 12787c47ec9e2ca0da2c798777cb48fdb1ea36576018f647ddb84935931455dd196a347e2b014afad18f7edb71f029f0c0f27ef28854ebb07cf3c88ec29d16d5              833 main/binary-arm64/Packages.gz
  19cfb803087fc6cbd16e2440b0b37549d9b1056df7df29707dea6825bad32d5eab0c376448fea2c3129f452dc137c230db40e860b6f5f5d64c86fab6a8b46fd4              144 main/binary-arm64/Release
